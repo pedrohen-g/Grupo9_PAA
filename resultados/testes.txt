@@ -1,0 +1,12 @@
+test_enunciado (test_fluxo.TesteFluxo.test_enunciado) ... ok
+test_inversa_necessaria (test_fluxo.TesteFluxo.test_inversa_necessaria) ... ok
+test_media (test_fluxo.TesteFluxo.test_media) ... ok
+test_origem_igual_ao_destino (test_fluxo.TesteFluxo.test_origem_igual_ao_destino) ... ok
+test_paralelas_e_opostas (test_fluxo.TesteFluxo.test_paralelas_e_opostas) ... ok
+test_pequena (test_fluxo.TesteFluxo.test_pequena) ... ok
+test_sem_caminho (test_fluxo.TesteFluxo.test_sem_caminho) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.009s
+
+OK

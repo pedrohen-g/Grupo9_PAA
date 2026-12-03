@@ -1,0 +1,11 @@
+origem,destino,capacidade
+Anapolis,Goiania,120
+Anapolis,Brasilia,100
+Anapolis,Campo Grande,80
+Goiania,Cuiaba,70
+Goiania,Campo Grande,60
+Brasilia,Cuiaba,80
+Brasilia,Goiania,30
+Campo Grande,Cuiaba,90
+Campo Grande,Dourados,50
+Dourados,Cuiaba,40

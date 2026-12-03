@@ -1,0 +1,18 @@
+Anapolis -> Cuiaba | 5 conexões
+  Anapolis -> Goiania -> Cuiaba   +6   acumulado 6
+  Anapolis -> Brasilia -> Cuiaba   +4   acumulado 10
+
+Fluxo máximo: 10 t/dia
+Fluxo / capacidade por trecho
+  Anapolis -> Goiania: 6/8
+  Anapolis -> Brasilia: 4/5
+  Goiania -> Cuiaba: 6/6
+  Brasilia -> Cuiaba: 4/4
+  Goiania -> Brasilia: 0/2
+
+Lado da origem: Anapolis, Brasilia, Goiania
+Lado do destino: Cuiaba
+Conexões do corte mínimo:
+  Goiania -> Cuiaba: 6
+  Brasilia -> Cuiaba: 4
+Capacidade do corte: 10 t/dia

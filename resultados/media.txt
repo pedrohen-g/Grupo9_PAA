@@ -1,0 +1,50 @@
+Anapolis -> Cuiaba | 26 conexões
+  Anapolis -> Goiania -> Cuiaba   +70   acumulado 70
+  Anapolis -> Brasilia -> Cuiaba   +80   acumulado 150
+  Anapolis -> Campo Grande -> Cuiaba   +80   acumulado 230
+  Anapolis -> Goiania -> Campo Grande -> Cuiaba   +10   acumulado 240
+  Anapolis -> Goiania -> Campo Grande -> Dourados -> Cuiaba   +40   acumulado 280
+  Anapolis -> Brasilia -> Formosa -> Sinop -> Cuiaba   +20   acumulado 300
+  Anapolis -> Rio Verde -> Jatai -> Rondonopolis -> Cuiaba   +39   acumulado 339
+  Anapolis -> Rio Verde -> Goiania -> Campo Grande -> Rondonopolis -> Cuiaba   +4   acumulado 343
+  Anapolis -> Rio Verde -> Goiania -> Campo Grande -> Rondonopolis -> Sinop -> Cuiaba   +2   acumulado 345
+  Anapolis -> Rio Verde -> Goiania -> Campo Grande -> Dourados -> Ponta Pora -> Corumba -> Cuiaba   +4   acumulado 349
+  Anapolis -> Rio Verde -> Jatai -> Cassilandia -> Campo Grande -> Dourados -> Ponta Pora -> Corumba -> Cuiaba   +6   acumulado 355
+
+Fluxo máximo: 355 t/dia
+Fluxo / capacidade por trecho
+  Anapolis -> Goiania: 120/120
+  Anapolis -> Brasilia: 100/100
+  Anapolis -> Campo Grande: 80/80
+  Goiania -> Cuiaba: 70/70
+  Goiania -> Campo Grande: 60/60
+  Brasilia -> Cuiaba: 80/80
+  Brasilia -> Goiania: 0/30
+  Campo Grande -> Cuiaba: 90/90
+  Campo Grande -> Dourados: 50/50
+  Dourados -> Cuiaba: 40/40
+  Anapolis -> Rio Verde: 55/55
+  Rio Verde -> Jatai: 45/45
+  Rio Verde -> Goiania: 10/12
+  Jatai -> Rondonopolis: 39/39
+  Jatai -> Cassilandia: 6/18
+  Cassilandia -> Campo Grande: 6/13
+  Rondonopolis -> Cuiaba: 43/43
+  Campo Grande -> Rondonopolis: 6/21
+  Dourados -> Ponta Pora: 10/15
+  Ponta Pora -> Corumba: 10/12
+  Corumba -> Cuiaba: 10/17
+  Brasilia -> Formosa: 20/28
+  Formosa -> Sinop: 20/20
+  Sinop -> Cuiaba: 22/22
+  Rondonopolis -> Sinop: 2/12
+  Goiania -> Rio Verde: 0/14
+
+Lado da origem: Anapolis
+Lado do destino: Brasilia, Campo Grande, Cassilandia, Corumba, Cuiaba, Dourados, Formosa, Goiania, Jatai, Ponta Pora, Rio Verde, Rondonopolis, Sinop
+Conexões do corte mínimo:
+  Anapolis -> Goiania: 120
+  Anapolis -> Brasilia: 100
+  Anapolis -> Campo Grande: 80
+  Anapolis -> Rio Verde: 55
+Capacidade do corte: 355 t/dia
